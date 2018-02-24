@@ -1,4 +1,4 @@
-# **APP USING IONIC**
+# **APP USING IONIC and BRACKETS**
 ## The main aim of the activity is to create an app using the IONIC
 
 THE INTERFACE OF THE APP CREATED IS AS FOLLOWS:
