@@ -16,7 +16,6 @@ the interface of app can be seen as below
 
 phots taken can be saved as as below in the fire base user prevously created
 ![5](https://github.com/vbhanusudheer/ASE-Assignment/blob/master/WhatsApp%20Image%202018-03-02%20at%206.12.30%20PM.jpeg)
-
 THANK YOU
 
 
